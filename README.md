@@ -52,5 +52,5 @@ This project was developed to demonstrate:
 - Debugging and exception safety
   
 # 📫 Contact
-Created by Tia Dindayal and other associates as part of a university Computers Module.
-Email: tiadindayal@gmail.com
+Created by Tia Reanka Naidoo and other associates as part of a university Computers Module.
+Email: tiarnaidoo@gmail.com
